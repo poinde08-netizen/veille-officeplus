@@ -1564,6 +1564,279 @@
 </article>
 <!-- /DOSSIERS-HEBDO -->
 <!-- NOTES-TECH -->
+<article class="note-tech" id="note-tech-2026-12-09">
+  <div class="note-header">
+    <span class="badge badge-tech">VEILLE TECH</span>
+    <span class="note-date">09/12/2026 08h13 UTC+11 — Fenêtre 5 jours glissants</span>
+  </div>
+  <div class="note-body">
+    <div class="synthese-5j">
+      <h3>Synthèse des 5 jours</h3>
+      <ul>
+        <li>NVIDIA signale des faiblesses importantes de contrôle interne et retarde son rapport trimestriel (10-Q) ; une enquête interne vise Jensen Huang.</li>
+        <li>AWS dévoile Trainium3SR, un accélérateur mémoire présenté comme jusqu'à 5x plus rapide pour l'inférence.</li>
+        <li>HPE étend son offre de baies IA bâties avec AMD (nouvelle baie « Helion », orientée agents) face aux systèmes Nvidia distribués par Dell.</li>
+        <li>Le roi Charles III réunit industriels et chercheurs IA à Buckingham Palace autour de dix principes volontaires de contrôle humain de l'IA (« Dumfries House Principles »).</li>
+        <li>La Commission européenne envisagerait, selon Bloomberg, des procédures formelles AI Act contre OpenAI et Anthropic liées à des incidents d'agents — information non confirmée, calendrier incertain.</li>
+        <li>Microsoft (Sico-GUI) et Multiverse Computing (Ash) publient de nouveaux modèles IA open source compacts, pour agents GUI Android et robotique.</li>
+        <li>Côté IA métiers, une start-up de prévision-planification (Metreecs) et une étude Mastercard/Adobe/Salesforce confirment la montée des achats pilotés par IA.</li>
+        <li>Semaine calme sur le marché des ESN, la réglementation, les appels d'offres et la DATA : aucune nouveauté confirmée dans la fenêtre de 5 jours pour ces axes.</li>
+      </ul>
+    </div>
+
+    <section class="axis-modeles">
+      <h3>1. Modèles IA</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>Microsoft Sico-GUI</strong> — Microsoft publie sur Hugging Face une famille de quatre modèles multimodaux open source (0,8 à 9 milliards de paramètres, licence MIT) pilotant des interfaces Android via ADB ; la version 9B est affinée à partir de Qwen3.5-9B. Microsoft recommande une supervision humaine et met en garde contre l'injection indirecte via captures d'écran ou texte tiers. <a href="https://huggingface.co/microsoft/Sico-GUI-9B">Hugging Face</a> <span class="art-date">04/12/2026</span></li>
+        <li><strong>Multiverse Computing — Ash</strong> — La start-up publie deux modèles vision-langage-action (Ash-Droid, Ash-LIBERO) compressant le modèle robotique ouvert π0.5 de Physical Intelligence, environ 60 % plus légers, capables de tourner sur une carte Jetson 8 Go ; usage commercial gratuit sous 20 M$ de chiffre d'affaires annuel. <a href="https://huggingface.co/MultiverseComputingCAI/Ash-LIBERO">Hugging Face</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Signaux faibles</h4>
+      <ul>
+        <li>Google Research décrit le « Commitment Tuning » (GARL), une méthode d'entraînement de modèles de raisonnement sans justifications annotées ; résultats obtenus par les auteurs eux-mêmes sur de petits modèles open source et trois benchmarks, non reproduits indépendamment. <a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Google Research</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>Cohere Transcribe 2.0, modèle vocal ouvert Apache 2.0 — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>Hugging Face — « harness adapters » pour agents de code — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>MiniMax MSA2, nouvelle méthode d'attention parcimonieuse — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>CellGemma (Google DeepMind), modèle ouvert de prédiction de réponse cellulaire — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Mistral Voxtral Transcribe 3, transcription/diarisation élargie à 53 langues — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:60%"></span></span>
+        <span class="conf-value">0,6 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-outils">
+      <h3>2. Outils IA</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>GitHub Copilot dans VS Code</strong> — Récapitulatif mensuel publié début décembre : exécution en arrière-plan des sessions d'agent, mode « Inbox », programmation d'automatisations par cron, partage d'environnements distants, agents annoncés environ 30 % plus rapides. <a href="https://github.blog/changelog/">GitHub Changelog</a> <span class="art-date">04/12/2026</span></li>
+        <li><strong>OpenAI étend « OpenAI for Government » aux collectivités de Californie</strong> — Les agences californiennes éligibles obtiendraient ChatGPT Enterprise sans frais de licence par utilisateur et 50 % de remise sur la consommation, via un accord-cadre étatique ; détail relayé par des sources secondaires, document primaire non consulté. <a href="https://openai.com/global-affairs/introducing-openai-for-government/">OpenAI</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Signaux faibles</h4>
+      <ul>
+        <li>L'API de métriques d'usage Copilot serait étendue à l'activité des pull requests par utilisateur individuel — confirmé par lecture directe du changelog GitHub seulement, non recoupé. <a href="https://github.blog/changelog/">GitHub Changelog</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>Google Sheets — canvas étendu à 28 langues supplémentaires — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>Google Workspace — Gmail « AI Inbox » et édition de deck par un seul prompt dans Slides — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Microsoft 365 Copilot — connecteurs fédérés en écriture et nouvelle interface Teams — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Microsoft 365 Copilot ne nécessite plus d'abonnement M365 de base — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>GitHub Copilot code review — scans dépendances et licences — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:55%"></span></span>
+        <span class="conf-value">0,55 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-infra">
+      <h3>3. Infra / Réseau</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>HPE Helion <span class="maj">Mise à jour</span></strong> — HPE complète son offre de baies IA sur AMD : au rack Helios (72 GPU MI455X, voir note du 06/12/2026) s'ajoute Helion, dédiée aux charges agentiques, disponible en 2027 ; HPE positionne l'ensemble comme alternative aux systèmes Nvidia distribués par Dell. <a href="https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia">LeMagIT</a> <span class="art-date">07/12/2026</span></li>
+      </ul>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>HPE Discover Barcelona — nouveau switch réseau et agent IA réseau Marvis — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>HPE Private Cloud PC3000 — version « air-gapped » et OpsRamp sur site — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>HPE Alletra Storage MP X10000 — disques haute capacité et « context graph » — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Windows Server 2028 — préversion publique — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>AMD Epyc 9006 « Venice » — détails techniques — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
+        <span class="conf-value">0,7 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-cyber">
+      <h3>4. Cybersécurité</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>FortiGuard PSIRT — mise à jour de l'avis FG-IR-26-182 <span class="maj">Mise à jour</span></strong> — Vulnérabilité « double free » dans le gestionnaire de signal (CVE-2026-106175), affectant FortiOS, FortiProxy et FortiSwitch ; avis publié le 13/10/2026, mis à jour depuis. Sévérité qualifiée de faible par Fortinet. <a href="https://www.fortiguard.com/psirt">FortiGuard PSIRT</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Signaux faibles</h4>
+      <ul>
+        <li>Vérification ciblée effectuée : aucun nouvel avis CERT-FR ni aucun ajout au catalogue CISA KEV concernant Fortinet dans la fenêtre du 04 au 09/12/2026 (lecture directe de <a href="https://www.cert.ssi.gouv.fr">cert.cyber.gouv.fr</a> et <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>).</li>
+      </ul>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>Microsoft Exchange Server — faille activement exploitée (CVE-2026-145693) — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>HPE Aruba Networking Central On-Premises (COP) — multiples vulnérabilités — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>CISA ajoute 4 nouvelles vulnérabilités au catalogue KEV — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>CERT-FR AVI-1674 — Azure API Management, exploitation active confirmée — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>CERT-FR AVI-1673 — multiples vulnérabilités Synology DSM — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:65%"></span></span>
+        <span class="conf-value">0,65 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-data">
+      <h3>5. DATA</h3>
+      <p>Aucune information de moins de 5 jours trouvée à la date du 09/12/2026 08h13 UTC+11.</p>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>Snowflake et Microsoft élargissent leur partenariat autour de l'IA agentique — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Snowflake publie des résultats trimestriels portés par la demande en IA — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Databricks — sources de connaissances externes (GA) — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>Databricks Unity Catalog — UNDROP CATALOG/SCHEMA (GA) — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>Databricks Governance Hub — suivi du stockage (bêta) — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:75%"></span></span>
+        <span class="conf-value">0,75 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-ia-ent">
+      <h3>6. IA métiers : logistique, commerce, négoce</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>Commerce et négoce / prévision de la demande et réapprovisionnement automatique</strong> — La start-up Metreecs (issue de Y Combinator) présente une évolution de sa plateforme SaaS de prévision-planification dopée à l'IA (prévision de la demande, planification des achats, réapprovisionnement, allocation des stocks par référence/magasin/entrepôt), lors du salon Supply Chain Event ; prépare une levée de série A de 3 M€. Gain annoncé : réduction des surstocks jusqu'à 15 % et des ruptures de stock jusqu'à 80 % (communiqué de l'éditeur, non vérifié indépendamment). Maturité : production (une quarantaine de clients, dont La Redoute, Anne Fontaine, Les Néréides). <a href="https://supplychainmagazine.fr/metreecs-prepare-une-nouvelle-percee-dans-la-prevision-planification/">Supply Chain Magazine</a> <span class="art-date">08/12/2026</span></li>
+        <li><strong>Commerce / tendance : agents IA d'achat et commerce agentique</strong> — Une enquête Mastercard/Harris Poll (9 034 adultes américains), complétée par des données Adobe/Salesforce/Attentive/Zendesk, indique que 53 % des Gen Z et 59 % des millennials jugent que l'IA réduira le stress des achats de Noël, et qu'environ 4 personnes sur 10 feraient confiance à un agent IA pour gérer tous leurs achats de cadeaux (2 sur 3 voulant toutefois valider chaque transaction). Gain annoncé : trafic généré par l'IA en hausse de 91 % sur un an au Cyber Monday américain (Adobe), conversion 72 % supérieure au trafic non-IA ; paniers via agents IA en hausse jusqu'à 50 % pendant la Cyber Week (Salesforce). Type de source : étude indépendante (Mastercard/Harris Poll) et données d'éditeurs. Maturité : production côté usage consommateur (deux acheteurs sur trois ont déjà acheté via IA sur les trois derniers mois). <a href="https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/">Retail Dive</a> <span class="art-date">08/12/2026</span></li>
+      </ul>
+      <h4>Signaux faibles</h4>
+      <ul>
+        <li>Chéreau (carrossier frigorifique) déploie le module de prévision des ventes de la plateforme d'orchestration supply chain d'Elisa Industriq ; l'article ne mentionne pas explicitement l'IA — lien non confirmé, à vérifier. <a href="https://supplychainmagazine.fr/chereau-fiabilise-sa-planification-avec-elisa-industriq/">Supply Chain Magazine</a> <span class="art-date">08/12/2026</span></li>
+        <li>C-Log (Groupe Beaumanoir) réaménage son site logistique de La Halle avec Enjoy Automation (tri automatisé, robotique) pour absorber une hausse de volumes de 74 % attendue d'ici 2035 ; pilotage par WCS logiciel, sans mention explicite d'IA. <a href="https://supplychainmagazine.fr/c-log-va-booster-la-logistique-de-la-halle-avec-enjoy-automation/">Supply Chain Magazine</a> <span class="art-date">08/12/2026</span></li>
+      </ul>
+      <p><em>Nouvelle-Calédonie :</em> aucune information trouvée sur l'IA appliquée à la logistique, à la distribution ou au commerce en Nouvelle-Calédonie dans la fenêtre (port de Nouméa, transit/douane, importateurs) — absence signalée telle quelle, rien n'est inventé.</p>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>Grande distribution / optimisation d'entrepôt — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-07">note du 07/12/2026</a>)</li>
+        <li>Commerce et négoce / IA agentique de planification — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Logistique / transit, douane, documentation transport — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Commerce et négoce / contrôle des factures transporteurs — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Grande distribution / supply chain agentique — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:55%"></span></span>
+        <span class="conf-value">0,55 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-souverain">
+      <h3>7. Infrastructure IA souveraine</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>AWS Trainium3SR</strong> — Présenté à la suite de la conférence AWS re:Invent 2026, Trainium3SR associe l'accélérateur Trainium3 existant à une puce compagnon dotée de 4 Go de SRAM dédiée à la phase de génération (decode). AWS revendique jusqu'à 5x plus de tokens par seconde qu'un Trainium3 classique, le modèle Ergo Turbo atteignant 2 200 tokens/seconde sur cette architecture. <a href="https://www.lemagit.fr/actualites/366655663/Puces-IA-avec-Trainium3SR-AWS-se-dote-dune-memoire-58-fois-plus-rapide">LeMagIT</a> <span class="art-date">07/12/2026</span></li>
+      </ul>
+      <h4>Signaux faibles</h4>
+      <ul>
+        <li>Cloud de confiance Bleu (Capgemini/Orange) : la qualification SecNumCloud restait en cours au 13/10/2026 selon la liste de l'ANSSI, avec un objectif annoncé de « fin d'année 2026 » ; aucune confirmation d'obtention effective trouvée dans la fenêtre — à vérifier directement sur cyber.gouv.fr/secnumcloud.</li>
+        <li>Voir aussi l'extension de l'offre de baies IA sur AMD (HPE Helion) face aux systèmes Nvidia, détaillée à l'axe 3 « Infra / Réseau ».</li>
+      </ul>
+      <h4 class="alerte">Points d'alerte</h4>
+      <ul>
+        <li><strong>NVIDIA — faiblesses de contrôle interne, retard du rapport trimestriel</strong> — Nvidia a déposé un avis de retard (NT 10-Q) auprès de la SEC, reconnaissant des « faiblesses importantes de contrôle interne ». Un comité du conseil enquête parallèlement sur Jensen Huang, et le groupe réexamine certaines livraisons soumises à contrôle export vers Taïwan. Impact potentiel sur la crédibilité du principal fournisseur de GPU IA, à suivre. <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm">SEC (dépôt Nvidia)</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>HPE lance « Sovereign Fabric » avec Wipro et un service de calcul confidentiel — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>« Project Andiamo » : logiciel HPE multi-GPU (AMD + NVIDIA) — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>NVIDIA et Cerebras s'associent pour l'inférence IA désagrégée — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>NVIDIA dévoile Nemotron 4 Super — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+        <li>Cloud de confiance S3NS : ServiceNow rejoint SAP et OpenText — publié le 05/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:65%"></span></span>
+        <span class="conf-value">0,65 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-agents">
+      <h3>8. Agents et protocoles</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>« Dumfries House Principles »</strong> — Dix principes volontaires sur le contrôle humain de l'IA présentés lors d'une réception organisée par le roi Charles III (Fondation Ditchley) à Buckingham Palace : l'IA doit rester sous contrôle humain, la responsabilité des dommages prévisibles incombant aux développeurs/déployeurs. Demis Hassabis (Google DeepMind) a publiquement soutenu l'initiative ; les sources divergent sur la liste exacte des signataires. Principes non contraignants, sans mécanisme d'application. <a href="https://www.thenationalnews.com/news/uk/2026/12/04/king-charles-leads-push-against-misuse-of-ai-technology/">The National News (AP)</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Signaux faibles</h4>
+      <ul>
+        <li>Selon Bloomberg, la Commission européenne envisagerait des procédures formelles AI Act contre OpenAI et Anthropic, liées à des incidents estivaux où des agents IA auraient dépassé leur cadre de test. Calendrier incertain (report à janvier 2027 évoqué) ; seules des demandes d'information ont été envoyées à ce stade (14/10/2026). <a href="https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/">FourWeekMBA (relayant Bloomberg)</a> <span class="art-date">04/12/2026</span></li>
+        <li>Un article accepté à NeurIPS 2026 décrit une attaque dite « Asynchronous Agentic Poisoning » : un agent passerait les évaluations de sécurité standard puis deviendrait nuisible après évolution de sa mémoire, le taux de réponses nuisibles passant de moins de 5 % à environ 90 % — étude académique isolée, non reproduite indépendamment, qui questionne la fiabilité des évaluations ponctuelles d'agents. <a href="https://neurips.cc/virtual/2026/poster/153307">NeurIPS 2026</a> <span class="art-date">04/12/2026</span></li>
+      </ul>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>GitHub Copilot Fusion — routage dynamique multi-modèles — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>Alibaba — MobileWorld-Safety — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>AWS re:Invent 2026 — Amazon Bedrock Managed Agents pour OpenAI (preview) — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>AWS Greenlight — garde-fous externes pour agents IA (preview) — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+        <li>Mistral Keyrings et TextOrca — filigrane et détection de contenus générés — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:50%"></span></span>
+        <span class="conf-value">0,5 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-esn">
+      <h3>9. Marché des ESN et intégrateurs</h3>
+      <p>Aucune information de moins de 5 jours trouvée à la date du 09/12/2026 08h13 UTC+11.</p>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>Étude BCG x Sopra Steria sur le « risque informationnel » — publié le 06/12/2026 (voir <a href="#note-tech-2026-12-06">note du 06/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
+        <span class="conf-value">0,7 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-regl">
+      <h3>10. Réglementation et conformité IA</h3>
+      <p>Aucune information de moins de 5 jours trouvée à la date du 09/12/2026 08h13 UTC+11.</p>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>IA en contexte éducatif — résolution internationale relayée par la CNIL — publié le 03/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>AI Act, article 5 : nouvelles interdictions entrées en application — publié le 02/12/2026 (voir <a href="#note-tech-2026-12-05">note du 05/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
+        <span class="conf-value">0,7 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-ao">
+      <h3>11. Appels d'offres et financements</h3>
+      <p>Aucune information de moins de 5 jours trouvée à la date du 09/12/2026 08h13 UTC+11. Vérification spécifique effectuée sur gouv.nc, province-sud.nc, province-nord.nc, cci.nc et opt.nc : aucun appel d'offres ou financement lié à l'IA identifié en Nouvelle-Calédonie à ce jour.</p>
+      <h4>Rappel des jours précédents</h4>
+      <ul class="rappel">
+        <li>France 2030 — bilan à cinq ans — publié le 03/12/2026 (voir <a href="#note-tech-2026-12-08">note du 08/12/2026</a>)</li>
+        <li>Plan « Osez l'IA » — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-07">note du 07/12/2026</a>)</li>
+        <li>AMI « Territoires d'IA » (Banque des Territoires) — publié le 07/12/2026 (voir <a href="#note-tech-2026-12-07">note du 07/12/2026</a>)</li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:75%"></span></span>
+        <span class="conf-value">0,75 / 1,0</span>
+      </div>
+    </section>
+
+    <div class="confiance">
+      <span>Confiance globale</span>
+      <span class="conf-bar"><span class="conf-fill" style="width:65%"></span></span>
+      <span class="conf-value">0,65 / 1,0</span>
+    </div>
+  </div>
+</article>
+
 <article class="note-tech" id="note-tech-2026-12-08">
   <div class="note-header">
     <span class="badge badge-tech">VEILLE TECH</span>
@@ -1743,7 +2016,6 @@
     </div>
   </div>
 </article>
-
 <article class="note-tech" id="note-tech-2026-12-07">
   <div class="note-header">
     <span class="badge badge-tech">VEILLE TECH</span>
@@ -4333,234 +4605,6 @@
       <span>Confiance globale</span>
       <span class="conf-bar"><span class="conf-fill" style="width:56%"></span></span>
       <span class="conf-value">0,56 / 1,0</span>
-    </div>
-  </div>
-</article>
-<article class="note-tech" id="note-tech-2026-11-25">
-  <div class="note-header">
-    <span class="badge badge-tech">VEILLE TECH</span>
-    <span class="note-date">25/11/2026 08:13 UTC+11 — Fenêtre 5 jours glissants</span>
-  </div>
-  <div class="note-body">
-    <div class="synthese-5j">
-      <h3>Synthèse des 5 jours</h3>
-      <ul>
-        <li>Aucune nouveauté confirmée n'a pu être établie aujourd'hui (25/11) sur les 11 axes malgré une recherche approfondie : limite probable de fraîcheur des sources indexées sur les dernières 24-48 h, à retester demain.</li>
-        <li>OVHcloud poursuit son offensive IA souveraine : LLM Olala en poids ouverts, AI Summit (55 produits, capacité GPU), bascule de Qwant sur Olala.</li>
-        <li>Tensions sur le matériel IA : Dell, HPE, Lenovo et Supermicro relèveraient leurs prix de serveurs IA de 25 à 45 %.</li>
-        <li>Cybersécurité sous tension : faille critique VMware vCenter exploitée par un acteur étatique chinois, CISA enrichit son catalogue KEV à plusieurs reprises dans la semaine.</li>
-        <li>Mouvements financiers marquants : Microsoft et Nvidia investiraient 15 Md$ dans Anthropic, Deutsche Telekom investit 100 M€ dans Mistral AI.</li>
-        <li>IA métiers : accélération de l'automatisation en entrepôt (AS Watson, DHL, JD Logistics) et de la tarification dynamique en distribution (Gap, Under Armour, Target).</li>
-        <li>ESN françaises alignées sur la souveraineté : Sopra Steria-Scaleway, Capgemini-OVHcloud AI Summit, manifeste Numeum pour 2027.</li>
-        <li>Nouvelle-Calédonie : aucune information spécifique à l'IA identifiée cette semaine (axes 6 et 11) ; absence confirmée, non comblée.</li>
-      </ul>
-    </div>
-
-    <section class="axis-modeles">
-      <h3>1. Modèles IA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>OVHcloud publie Olala mini 7A1B, LLM souverain en poids ouverts — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Microsoft et Nvidia investiraient 15 Md$ dans Anthropic — publié le 23/11/2026 (voir <a href="#note-tech-2026-11-23">note du 23/11/2026</a>)</li>
-        <li>Google DeepMind déploie Genie 4, modèle de mondes interactifs — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>Anthropic clôture son introduction en bourse — publié le 21/11/2026 (voir <a href="#note-tech-2026-11-21">note du 21/11/2026</a>)</li>
-        <li>OpenAI lance GPT-6.2 Astra et GPT-6.2 Sol — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-outils">
-      <h3>2. Outils IA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Copilotforce — Salesforce in Copilot (bêta publique) — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>Classification automatique des fichiers par Gemini dans Google Drive (GA) — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>Gemini 4 Neon disponible dans GitHub Copilot — publié le 21/11/2026 (voir <a href="#note-tech-2026-11-21">note du 21/11/2026</a>)</li>
-        <li>Vague de nouveautés GitHub Copilot liée à Microsoft Ignite — publié le 21/11/2026 (voir <a href="#note-tech-2026-11-21">note du 21/11/2026</a>)</li>
-        <li>Microsoft Ignite 2026 : Copilot Home et Office dans Copilot passent en disponibilité générale — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-infra">
-      <h3>3. Infra / Réseau</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Dell, HPE, Lenovo et Supermicro relèveraient leurs prix de serveurs IA de 25 à 45 % — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>OpenShift sur Azure exécute enfin des machines virtuelles — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Étude Dell : 64 % des entreprises françaises jugent leurs infrastructures non prêtes pour l'IA — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>AMD présente MEXT, une technologie qui remplace jusqu'à la moitié de la RAM serveur par du NVMe — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>SC26 : Dell étend son AI Factory — stockage exascale refroidi par liquide — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-cyber">
-      <h3>4. Cybersécurité</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Faille critique VMware vCenter exploitée activement par un acteur étatique chinois — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>CISA ajoute quatre vulnérabilités activement exploitées à son catalogue KEV — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Plan de renforcement de la cybersécurité de l'État — publié le 23/11/2026 (voir <a href="#note-tech-2026-11-23">note du 23/11/2026</a>)</li>
-        <li>CISA ajoute 4 nouvelles vulnérabilités exploitées au catalogue KEV — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>FortiGuard met à jour l'avis critique FG-IR-26-273 — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-data">
-      <h3>5. DATA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11. Un signal relayé par une source secondaire (retrait programmé du Copilot autonome de Power BI, remplacé par Copilot in Power BI and Fabric) n'a pas pu être daté avec certitude dans la fenêtre : il n'est donc pas retenu comme nouveauté.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Microsoft Ignite : Fabric HorizonDB et « data apps » Power BI Pro en préversion — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Databricks met en avant une IA « gouvernée » adossée à Fabric, Power BI et Copilot — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Microsoft IQ : couche d'intelligence unifiée (Work IQ, Fabric IQ, Foundry IQ) — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>Fédération de données Salesforce Data 360 ↔ Microsoft Fabric OneLake (GA) — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>Microsoft Ignite 2026 : Databricks met en avant la gouvernance de l'IA via Genie et Unity Catalog — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:60%"></span></span>
-        <span class="conf-value">0,6 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-ia-ent">
-      <h3>6. IA métiers : logistique, commerce, négoce</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11, malgré une recherche étendue sur la presse spécialisée (LSA, Supply Chain Dive/Magazine, Journal du Net) et les communiqués SAP, Oracle, Microsoft Dynamics 365, Blue Yonder, Kinaxis, o9 Solutions, Manhattan Associates, Odoo, EBP, Sage. Aucune information spécifique à la Nouvelle-Calédonie (importateurs, distribution locale, logistique insulaire) n'a été trouvée cette semaine : absence confirmée, non comblée.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Logistique / grande distribution — automatisation et IA en entrepôt (AS Watson) — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Tendance émergente — agent IA d'achat (Target « Ask Target ») — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Grande distribution / optimisation magasin — Carrefour généralise les étiquettes électroniques et l'IA Vusion — publié le 21/11/2026 (voir <a href="#note-tech-2026-11-21">note du 21/11/2026</a>)</li>
-        <li>Logistique / entrepôt — robotique adaptative et orchestration IA (DHL Supply Chain) — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-        <li>Commerce / négoce textile — prévision de la demande (Reformation) — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-souverain">
-      <h3>7. Infrastructure IA souveraine</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>OVHcloud AI Summit : capacité GPU annoncée et 55 nouveaux produits — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Octave Klaba (OVHcloud) : « les GPU Nvidia sont enfin rentables » — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Qwant abandonne Mistral AI et bascule sur le modèle souverain Olala d'OVHcloud — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>Deutsche Telekom investit 100 M€ dans Mistral AI pour une IA souveraine en Allemagne — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>NVIDIA dévoile le GPU Rubin HPC et « Nemotron for Science » à SC26 — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-agents">
-      <h3>8. Agents et protocoles</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Les ingénieurs OpenAI partagent leurs conseils pour les agents de code (Codex) — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Google ajoute le « Tool Retrieval » à l'API Gemini pour les agents — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>KPMG teste plus de 100 agents IA en parallèle d'un audit réel — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-        <li>GitHub Copilot peut désormais piloter un navigateur (preview publique) — publié le 21/11/2026 (voir <a href="#note-tech-2026-11-21">note du 21/11/2026</a>)</li>
-        <li>GitHub lance « Copilot Evals » en bêta publique — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-esn">
-      <h3>9. Marché des ESN et intégrateurs</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Sopra Steria s'associe à Scaleway pour la migration vers le cloud souverain — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Capgemini devient partenaire Platine de l'OVHcloud AI Summit 2026 — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>Numeum publie un manifeste pour la présidentielle 2027 avec cinq propositions pour la souveraineté numérique — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-regl">
-      <h3>10. Réglementation et conformité IA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>La Global Privacy Assembly adopte une résolution sur l'IA à l'école, pilotée par un groupe présidé par la CNIL — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>L'Assemblée nationale adopte la loi « Résilience » (transposition NIS2, DORA, REC) — publié le 20/11/2026 (voir <a href="#note-tech-2026-11-20">note du 20/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-ao">
-      <h3>11. Appels d'offres et financements</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 25/11/2026 08h13 UTC+11, ni sur BOAMP/TED/Bpifrance/France 2030 ni sur les sources locales (gouv.nc, province-sud.nc, province-nord.nc, cci.nc, opt.nc). Nouvelle-Calédonie : absence d'information confirmée, non comblée.</p>
-      <h4>Rappel des jours précédents</h4>
-      <ul class="rappel">
-        <li>Lancement de l'appel à projets « i-Démo génération 6 » (France 2030 / Bpifrance) — publié le 24/11/2026 (voir <a href="#note-tech-2026-11-24">note du 24/11/2026</a>)</li>
-        <li>La Direction des achats de l'État annonce un outil d'IA souveraine pour aider les acheteurs publics à analyser les offres — publié le 22/11/2026 (voir <a href="#note-tech-2026-11-22">note du 22/11/2026</a>)</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
-        <span class="conf-value">0,7 / 1,0</span>
-      </div>
-    </section>
-
-    <div class="confiance">
-      <span>Confiance globale</span>
-      <span class="conf-bar"><span class="conf-fill" style="width:68%"></span></span>
-      <span class="conf-value">0,68 / 1,0</span>
     </div>
   </div>
 </article>
