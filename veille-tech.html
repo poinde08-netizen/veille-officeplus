@@ -362,26 +362,51 @@
   @media (max-width:600px){
     table.hypotheses{display:block;overflow-x:auto;}
   }
+
+  /* Niveaux de maturité (Nouvelle-Calédonie) */
+  .niv{
+    display:inline-block;
+    font-size:0.68rem;
+    font-weight:700;
+    letter-spacing:0.03em;
+    padding:1px 8px;
+    border-radius:999px;
+    margin-right:6px;
+    white-space:nowrap;
+    color:#fff;
+  }
+  .niv-1{background:#15803D;}
+  .niv-2{background:#B45309;}
+  .niv-3{background:#B91C1C;}
+  .legend-item.niv-leg .niv{margin-right:0;}
+  p.echelle-nc{
+    margin:12px 0 0;
+    padding:8px 12px;
+    border-left:3px solid var(--c-souverain);
+    background:color-mix(in srgb, var(--c-souverain) 7%, transparent);
+    border-radius:4px;
+    font-size:0.88rem;
+  }
+  p.sans-nouveaute{
+    margin:12px 0 0;
+    font-size:0.82rem;
+    color:var(--text-muted);
+  }
 </style>
 </head>
 <body>
 <div class="page-header">
   <h1>Veille technologique quotidienne — Office Plus</h1>
-  <p class="subtitle">Note automatisée, fenêtre glissante de 5 jours avec dédoublonnage, publiée chaque matin. Dossier hebdomadaire le lundi. Les 14 dernières notes et les 12 derniers dossiers sont conservés.</p>
+  <p class="subtitle">Veille IA et technologie à l'échelle de la Nouvelle-Calédonie : note quotidienne sur 5 jours glissants avec dédoublonnage, dossier hebdomadaire le lundi. Chaque cas d'usage est classé par niveau de maturité. Les 14 dernières notes et les 12 derniers dossiers sont conservés.</p>
   <div class="legend">
-    <span class="legend-item modeles"><span class="legend-dot"></span>Modèles IA</span>
-    <span class="legend-item outils"><span class="legend-dot"></span>Outils IA</span>
-    <span class="legend-item infra"><span class="legend-dot"></span>Infra / Réseau</span>
-    <span class="legend-item cyber"><span class="legend-dot"></span>Cybersécurité</span>
-    <span class="legend-item data"><span class="legend-dot"></span>DATA</span>
-    <span class="legend-item dsi"><span class="legend-dot"></span>Décideurs IT / DSI</span>
-    <span class="legend-item conseil"><span class="legend-dot"></span>Conseil / Gestion de projet</span>
-    <span class="legend-item ia-ent"><span class="legend-dot"></span>IA métiers : logistique, commerce</span>
-    <span class="legend-item souverain"><span class="legend-dot"></span>Infra IA souveraine</span>
-    <span class="legend-item agents"><span class="legend-dot"></span>Agents et protocoles</span>
-    <span class="legend-item esn"><span class="legend-dot"></span>Marché ESN</span>
-    <span class="legend-item regl"><span class="legend-dot"></span>Réglementation IA</span>
-    <span class="legend-item ao"><span class="legend-dot"></span>AO et financements</span>
+    <span class="legend-item modeles"><span class="legend-dot"></span>Repères IA utilisables</span>
+    <span class="legend-item ia-ent"><span class="legend-dot"></span>Processus métiers et IA</span>
+    <span class="legend-item data"><span class="legend-dot"></span>Gestion de la donnée</span>
+    <span class="legend-item infra"><span class="legend-dot"></span>Infra, sécurité, conformité</span>
+    <span class="legend-item esn"><span class="legend-dot"></span>Marché et opportunités locales</span>
+    <span class="legend-item niv-leg"><span class="niv niv-1">N1</span>Prêt à l'emploi</span>
+    <span class="legend-item niv-leg"><span class="niv niv-2">N2</span>Avec un intégrateur</span>
+    <span class="legend-item niv-leg"><span class="niv niv-3">N3</span>Projet structuré</span>
   </div>
 </div>
 <!-- DOSSIERS-HEBDO -->
