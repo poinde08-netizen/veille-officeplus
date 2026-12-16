@@ -1668,6 +1668,262 @@
 </article>
 <!-- /DOSSIERS-HEBDO -->
 <!-- NOTES-TECH -->
+<article class="note-tech" id="note-tech-2026-12-17">
+  <div class="note-header">
+    <span class="badge badge-tech">VEILLE TECH</span>
+    <span class="note-date">17/12/2026 08:08 UTC+11 — Fenêtre 5 jours glissants</span>
+  </div>
+  <div class="note-body">
+<div class="synthese-5j">
+  <h3>Synthèse des 5 jours</h3>
+  <ul>
+    <li>Cybersécurité (alerte) : faille critique non authentifiée sur Oracle Database Server (CVSS 9,8) et compromission de comptes développeurs Redis avec risque de versions piégées — vigilance recommandée avant toute mise à jour Redis postérieure au 14/12.</li>
+    <li>Outils IA : GitHub Copilot ajoute Kimi K3.1 Pro (Moonshot AI) en disponibilité générale, déprécie cinq modèles (Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash/4 Argon, Grok 4.6) et déploie les « MCP Apps » dans son interface de conversation.</li>
+    <li>Modèles IA : OpenAI lance Skydive, agent de contrôle d'ordinateur par la voix limité à macOS (Pro hors UE/Royaume-Uni/Suisse, Business Premium) ; Anthropic et Arm avancent sur le Model Hardware Standard, norme ouverte pour piloter des appareils physiques par agent IA.</li>
+    <li>Infra/Réseau, DATA, IA métiers, Infrastructure IA souveraine, ESN, Agents/protocoles, Réglementation, AO/financements : journée pauvre en nouveautés strictement datées dans la fenêtre de 5 jours, au-delà de ce qui est déjà publié.</li>
+    <li>Nouvelle-Calédonie : aucune information nouvelle confirmée (cas d'usage IA métiers, cadre réglementaire, appels d'offres) ; un signal faible non daté évoque un marché numérique local (refonte de sites gouvernementaux) sans lien avec l'IA.</li>
+  </ul>
+</div>
+
+<section class="axis-modeles">
+  <h3>1. Modèles IA</h3>
+  <h4>Nouveautés</h4>
+  <ul>
+    <li><strong>OpenAI lance Skydive, agent de contrôle d'ordinateur par la voix ou le texte</strong> — interface qui voit l'écran, clique, tape et navigue dans les applications sur instruction vocale ou écrite, avec annotations en superposition. Déploiement limité à l'app ChatGPT macOS, pour les abonnés Pro (hors UE/Royaume-Uni/Suisse) et Business Premium (partout), sans extension Windows annoncée. OpenAI revendique des temps de réaction jusqu'à 17 à 26 fois plus rapides qu'avec l'usage actuel de l'ordinateur dans ChatGPT (chiffre d'éditeur, non vérifié indépendamment). Fait établi, annonce officielle. <a href="https://openai.com/index/meet-skydive/">OpenAI</a> <span class="art-date">14/12/2026</span></li>
+    <li><strong>Anthropic et Arm présentent l'avancement du Model Hardware Standard (MHS)</strong> — spécification destinée à permettre à des agents IA de piloter en sécurité des appareils physiques (bras robotique, capteur basse consommation). Intégrations citées chez Infineon, NXP, Universal Robots et AWS (Strands Agents), ainsi qu'une étude chez Oracle ; norme prévue en open source, sans date arrêtée. Fait établi pour l'annonce, inférence sur la portée concrète. <a href="https://www.anthropic.com/news/model-hardware-standard-arm">Anthropic</a> <span class="art-date">16/12/2026</span></li>
+  </ul>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>Anthropic relève son évaluation du risque catastrophique et retarde son prochain modèle frontière — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Claude — routeur de modèle « Auto » en bêta Enterprise — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Turquie — 5 modèles ouverts BİLGE, dont Bilge-gemma3-27B-it — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Arena.ai élargit son Safety Leaderboard à 39 modèles — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Google déploie Search Live avec réponses visuelles Gemini 4 Live — publié le 15/12/2026 (voir <a href="#note-tech-2026-12-15">note du 15/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:65%"></span></span>
+    <span class="conf-value">0,65 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-outils">
+  <h3>2. Outils IA</h3>
+  <h4>Nouveautés</h4>
+  <ul>
+    <li><strong>GitHub Copilot ajoute Kimi K3.1 Pro (Moonshot AI) en disponibilité générale</strong> — modèle à poids ouverts optimisé pour la programmation en plusieurs étapes, hébergé via Fireworks AI. Accessible en facturation à l'usage aux forfaits Pro, Pro+, Max, Business et Enterprise (exclu des requêtes premium incluses dans les forfaits annuels) ; désactivé par défaut pour Business/Enterprise, à activer par un administrateur. Annonce officielle. <a href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/">GitHub Changelog</a> <span class="art-date">15/12/2026</span></li>
+    <li><strong>GitHub Copilot déprécie cinq modèles au 14 décembre 2026</strong> — retrait de Claude Fable 5, Claude Haiku 4.5 (sauf abonnés individuels annuels), Gemini 3.8 Flash, Gemini 4 Argon et Grok 4.6, avec bascule recommandée vers Claude Fable 5.2, Claude Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon et Grok 4.7. Kimi K3 sera à son tour déprécié le 18 décembre 2026. Annonce officielle. <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/">GitHub Changelog</a> <span class="art-date">15/12/2026</span></li>
+    <li><strong>MCP Apps dans l'app GitHub Copilot, en préversion publique</strong> — affichage d'applications interactives issues du Model Context Protocol directement dans la conversation ou le panneau latéral (ex. graphique de latence Datadog, schéma Excalidraw), sans quitter la session. Fonctionne avec tout serveur MCP connecté proposant une MCP App. Préversion publique. <a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/">GitHub Changelog</a> <span class="art-date">16/12/2026</span></li>
+  </ul>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>GitHub Copilot — revue de code en GA (modes Adaptive/Max, scans de sécurité), remise de 30 % — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>GitHub Copilot — « Agent Merge in the cloud » — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>GitHub Noodles — espace de collaboration humains/agents, serveur MCP intégré — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>GitHub Copilot — « computer use » sur Linux et en sessions cloud — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>GitHub Copilot — « Decision models » en préversion publique (CLI, SDK) — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:75%"></span></span>
+    <span class="conf-value">0,75 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-infra">
+  <h3>3. Infra / Réseau</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune information de moins de 5 jours trouvée à la date du 17/12/2026 08:08 UTC+11, malgré des recherches ciblées sur Scale Computing, VMware/Broadcom, Dell, HP, Lenovo, Synology et le Wi-Fi 6/7. Une statistique IDC sur l'adoption du Wi-Fi 7 en entreprise, datée du 10/12/2026, est antérieure à la fenêtre et n'est donc pas retenue.</p>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>Red Hat sort MTV 5, migration VMware et Hyper-V vers OpenShift facilitée — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Synology lance la GridStation GS3400 — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
+    <span class="conf-value">0,40 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-cyber">
+  <h3>4. Cybersécurité</h3>
+  <h4>Nouveautés</h4>
+  <ul>
+    <li><strong>Oracle Database Server — faille critique exploitable sans authentification (CVE-2026-127507)</strong> — vulnérabilité CVSS v3.1 9,8 dans Oracle Database Server (branches 19.3-19.32, 21.3-21.24, 23.4.0-23.26.3), exploitable à distance sans authentification ni interaction utilisateur, permettant l'exécution de code arbitraire. Correctifs disponibles dans le bulletin Oracle du 15/12/2026. Fait établi, annonce officielle. <a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/">CERT-FR</a> <span class="art-date">16/12/2026</span></li>
+    <li><strong>Redis — comptes développeurs compromis, risque de versions piégées</strong> — le 14/12/2026, un attaquant a compromis les comptes de deux développeurs Redis et poussé des workflows malveillants dans plusieurs dépôts (Redis, RediSearch, RedisJSON, RedisTimeSeries, le provider Terraform rediscloud). Redis ignore encore quels secrets ont pu être exposés ; des versions en apparence légitimes pourraient être piégées. Fait établi, annonce officielle relayée. <a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/">CERT-FR (relayant Aikido)</a> <span class="art-date">16/12/2026</span></li>
+    <li><strong>GitLab — vulnérabilité permettant l'exécution de code à distance</strong> — se référer au bulletin GitLab pour les versions concernées et les correctifs. Fait établi, annonce officielle. <a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/">CERT-FR</a> <span class="art-date">15/12/2026</span></li>
+    <li><strong>Xen — multiples vulnérabilités, risque de déni de service</strong> — plusieurs failles dans l'hyperviseur Xen pouvant entraîner un déni de service à distance ; se référer au bulletin Xen pour le détail des versions affectées. Fait établi, annonce officielle. <a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/">CERT-FR</a> <span class="art-date">14/12/2026</span></li>
+  </ul>
+  <h4 class="alerte">Points d'alerte</h4>
+  <ul>
+    <li>Faille Oracle Database Server (CVE-2026-127507, CVSS 9,8) : exploitable à distance sans authentification, à corriger en priorité sur tout serveur Oracle exposé.</li>
+    <li>Compromission de la chaîne de publication Redis depuis le 14/12/2026 : vérifier les versions installées et éviter toute mise à jour non vérifiée avant clarification officielle de Redis Inc.</li>
+  </ul>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>Opération internationale « Checkmate » démantèle le ransomware Chaos — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>CISA KEV ajoute deux failles critiques exploitées : JetBrains TeamCity et Palo Alto PAN-OS — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Nestlé — précisions sur la demande de rançon — publié le 15/12/2026 (voir <a href="#note-tech-2026-12-15">note du 15/12/2026</a>)</li>
+    <li>FortiAnalyzer/FortiManager — faille critique activement exploitée (CVE-2026-147577) — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
+    <li>Cisco Secure Email Gateway — RCE root activement exploitée — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:90%"></span></span>
+    <span class="conf-value">0,90 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-data">
+  <h3>5. DATA</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et datée avec certitude dans la fenêtre du 12 au 17/12/2026 pour Microsoft Fabric/Power BI, Databricks ou Snowflake, au-delà de ce qui est déjà publié.</p>
+  <h4>Signaux faibles</h4>
+  <ul>
+    <li>Report possible du retrait de l'outil Power BI Q&amp;A, de décembre 2026 à février 2027 — signal faible, mise à jour évoquée par des sources secondaires mais non confirmée directement sur la page officielle Microsoft. <a href="https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Deprecating-Power-BI-Q-amp-A/ba-p/5173970">Microsoft Fabric Community Blog</a> <span class="art-date">date non confirmée</span></li>
+  </ul>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>Snowflake améliore significativement son tableau de bord de qualité des données — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Snowflake lance les vues sémantiques « caller's-rights » et « composable » — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Snowflake CoWork retient une mémoire utilisateur implicite entre sessions — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Snowflake lance Cortex Sense en préversion ; « Join policies » en GA — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
+    <li>Microsoft Fabric — nouveautés FabCon SQLCon Barcelone — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:45%"></span></span>
+    <span class="conf-value">0,45 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-ia-ent">
+  <h3>6. IA métiers : logistique, commerce, négoce</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et distincte de ce qui est déjà publié dans la fenêtre du 12 au 17/12/2026, malgré des recherches ciblées sur la supply chain, le retail, la grande distribution, les éditeurs de planification (Blue Yonder, Kinaxis, o9 Solutions, Manhattan Associates, Odoo, EBP, Sage) et les études publiques (Capgemini Research Institute, Bpifrance, McKinsey).</p>
+  <p><em>Nouvelle-Calédonie :</em> aucune information trouvée concernant l'IA appliquée à la logistique, aux importateurs ou à la distribution locale, à la date du 17/12/2026 ; absence non comblée.</p>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>Grande distribution / gouvernance du commerce agentique — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Commerce de détail / visibilité catalogue dans les assistants d'achat IA — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Grande distribution / media retail — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
+    <li>Adoption de l'IA par les TPE-PME françaises — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
+    <li>Commerce / commerce agentique — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:35%"></span></span>
+    <span class="conf-value">0,35 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-souverain">
+  <h3>7. Infrastructure IA souveraine</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et datée dans la fenêtre du 12 au 17/12/2026 pour NVIDIA, AMD, Intel, OVHcloud, Scaleway, 3DS Outscale, S3NS ou Bleu, au-delà de ce qui est déjà publié.</p>
+  <h4>Signaux faibles</h4>
+  <ul>
+    <li>Rappel de contexte : OVHcloud et Scaleway disposent déjà de la qualification SecNumCloud 3.2 pour leurs offres GPU/IA souveraine, tandis que Bleu (Orange/Capgemini) et NumSpot sont en cours de qualification ; aucune annonce officielle datée du 12-17/12 confirmant une nouvelle qualification. <a href="https://www.journaldunet.com/cloud/1541471-comparatif-des-clouds-souverains-dans-l-ia-ovhcloud-se-demarque/">JournalDuNet</a> <span class="art-date">date non confirmée</span></li>
+  </ul>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>Le marché mondial des serveurs bondit à 227,6 Md$ au T3 2026 (+97,3 %) — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Cloudflare signe un contrat de calcul IA de plus de 8,6 Md$ sur 7 ans — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Samsung investit 14,5 Md$ dans le refroidissement des datacenters IA — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Pénurie de composants IA : la facture matérielle de Wikimedia Foundation triple — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>La DINUM, la DITP et Inria signent deux accords-cadres de trois ans — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
+    <span class="conf-value">0,40 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-agents">
+  <h3>8. Agents et protocoles</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et datée dans la fenêtre du 12 au 17/12/2026 pour le Model Context Protocol (dernier billet officiel du 11/11/2026), l'OWASP Top 10 for LLM/Agentic Applications (version du 03/08/2026) ou les principaux frameworks d'agents, au-delà de ce qui est déjà publié.</p>
+  <h4>Signaux faibles</h4>
+  <ul>
+    <li>Signal non confirmé, source tierce à la date imprécise : un retour conjoint d'Anthropic et d'OpenAI sur la sécurité des agents IA après une pause de collaboration serait évoqué ; à vérifier auprès des sources officielles avant toute republication. <span class="art-date">non daté avec certitude</span></li>
+  </ul>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>OpenAI ferme définitivement son API de fine-tuning self-serve — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Anthropic — API Plugins en GA pour les administrateurs Enterprise — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Signal faible — risque de chaîne d'approvisionnement logicielle sur le MCP — publié le 15/12/2026 (voir <a href="#note-tech-2026-12-15">note du 15/12/2026</a>)</li>
+    <li>Claude Messages API — outils asynchrones ; Claude Security Center — sortie de bêta — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
+    <li>« WSP-Harness » — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:35%"></span></span>
+    <span class="conf-value">0,35 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-esn">
+  <h3>9. Marché des ESN et intégrateurs</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et datée dans la fenêtre du 12 au 17/12/2026 pour Capgemini, Sopra Steria, Eviden/Atos, Orange Business ou Numeum, au-delà de ce qui est déjà publié. Les dernières annonces identifiées sur l'IA souveraine (consortium AION, Live Intelligence d'Orange Business, MogwAI d'Eviden/Atos, accord-cadre Sopra Steria/Computacenter/Caisse des Dépôts) datent de mars à juillet 2026.</p>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>L'Observatoire Numeum-Xerfi relève sa prévision de croissance du marché numérique français 2026 — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
+    <li>Sopra Steria évince son directeur général — publié le 11/12/2026 (voir <a href="#note-tech-2026-12-11">note du 11/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:35%"></span></span>
+    <span class="conf-value">0,35 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-regl">
+  <h3>10. Réglementation et conformité IA</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et datée dans la fenêtre du 12 au 17/12/2026 pour l'AI Act, le RGPD appliqué à l'IA, la CNIL, SecNumCloud, NIS2 ou DORA, au-delà de ce qui est déjà publié. Le vote définitif de la loi « Résilience » (NIS2, volet DORA), évoqué les 14 et 15/12, n'a pas pu être confirmé par les sources consultées (Journal du Net, Clubic, Le Monde Informatique).</p>
+  <p><em>Nouvelle-Calédonie :</em> aucun cadre réglementaire IA local identifié à la date du 17/12/2026 (gouv.nc) ; absence non comblée.</p>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>La CNIL publie une fiche pratique sur les décisions automatisées — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>Loi « Résilience » (NIS2, volet DORA) — accord parlementaire, vote définitif attendu — publié le 16/12/2026 (voir <a href="#note-tech-2026-12-16">note du 16/12/2026</a>)</li>
+    <li>La CNIL, Inria, le PEReN et l'ANSSI publient PANAME — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+    <li>La Commission européenne prépare des procédures AI Act contre OpenAI et Anthropic — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+    <li>La Commission européenne désigne AWS et Azure premiers « contrôleurs d'accès » du cloud — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
+    <span class="conf-value">0,40 / 1,0</span>
+  </div>
+</section>
+
+<section class="axis-ao">
+  <h3>11. Appels d'offres et financements</h3>
+  <h4>Nouveautés</h4>
+  <p>Aucune nouveauté confirmée et datée avec certitude dans la fenêtre du 12 au 17/12/2026, en France comme en Nouvelle-Calédonie. Les dispositifs identifiés (garantie FranceNum de 27,5 M€ pour prêts IA PME, 3<sup>e</sup> promotion Bpifrance « Pionniers de l'IA ») sont antérieurs à l'ouverture de la fenêtre. BOAMP et TED n'ont pas permis d'isoler d'avis daté de la fenêtre stricte.</p>
+  <h4>Nouvelle-Calédonie</h4>
+  <p>Un marché public référencé « 2026-DINUM-52051 » (refonte d'une quarantaine de sites internet gouvernementaux en une plateforme unifiée) a été repéré sur le portail marchespublics.nc, mais il ne s'agit pas d'un marché lié à l'IA et sa date de publication n'a pas pu être confirmée (accès réservé aux comptes professionnels) ; signalé à titre de signal faible non daté, sans invention de données manquantes.</p>
+  <h4>Rappel des jours précédents</h4>
+  <ul class="rappel">
+    <li>France 2030 — 75 M€ pour le cloud souverain français (OVHcloud, Scaleway, Cloud Temple) — publié le 10/12/2026 (voir <a href="#note-tech-2026-12-10">note du 10/12/2026</a>)</li>
+  </ul>
+  <div class="conf-row">
+    <span class="conf-label">Confiance section</span>
+    <span class="conf-bar"><span class="conf-fill" style="width:30%"></span></span>
+    <span class="conf-value">0,30 / 1,0</span>
+  </div>
+</section>
+
+    <div class="confiance">
+      <span>Confiance globale</span>
+      <span class="conf-bar"><span class="conf-fill" style="width:48%"></span></span>
+      <span class="conf-value">0,48 / 1,0</span>
+    </div>
+  </div>
+</article>
 <article class="note-tech" id="note-tech-2026-12-16">
   <div class="note-header">
     <span class="badge badge-tech">VEILLE TECH</span>
@@ -4816,173 +5072,6 @@
         <span class="conf-label">Confiance section</span>
         <span class="conf-bar"><span class="conf-fill" style="width:10%"></span></span>
         <span class="conf-value">0,1 / 1,0</span>
-      </div>
-    </section>
-
-    <div class="confiance">
-      <span>Confiance globale</span>
-      <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-      <span class="conf-value">0,2 / 1,0</span>
-    </div>
-  </div>
-</article>
-<article class="note-tech" id="note-tech-2026-12-03">
-  <div class="note-header">
-    <span class="badge badge-tech">VEILLE TECH</span>
-    <span class="note-date">03/12/2026 08:13 UTC+11 — Fenêtre 5 jours glissants</span>
-  </div>
-  <div class="note-body">
-    <div class="synthese-5j">
-      <h3>Synthèse des 5 jours</h3>
-      <ul>
-        <li>Journée sans nouveauté vérifiable et datée avec certitude sur l'ensemble des 11 axes de la veille, après recherche ciblée sur les sources prioritaires de chaque axe.</li>
-        <li>Cybersécurité et marché des ESN : recherche infructueuse sur la fenêtre, probablement un effet de latence d'indexation des pages d'actualité (CERT-FR, ANSSI, newsrooms ESN) plutôt qu'une absence réelle d'événements.</li>
-        <li>Réglementation : l'entrée en application le 02/12/2026 des nouvelles interdictions de l'AI Act (deepfakes intimes non consentis, pédopornographie générée par IA) avait déjà été signalée comme échéance connue dans la note du 02/12/2026 ; non republiée ici faute d'élément nouveau.</li>
-        <li>DATA : une évolution Databricks sur l'accès externe par défaut aux tables Unity Catalog (effet au 10/12/2026) a été repérée mais sa date de publication n'a pas pu être confirmée dans la fenêtre ; signalée en signal faible, non vérifiée indépendamment.</li>
-        <li>IA métiers (axe 6) : plusieurs cas d'usage pertinents (Intersport/Grain de Malice via LSA, statistiques Databricks sur l'adoption de l'IA en supply chain, rapport MHI) repérés mais sans date de publication vérifiable dans la fenêtre ; signalés en signaux faibles plutôt que publiés comme nouveautés.</li>
-        <li>Nouvelle-Calédonie : absence confirmée sur les axes 9, 10 et 11 ; un marché public « Coaching IA » (tourisme) de la Province Sud repéré sans date fiable, signalé en signal faible sur l'axe 6.</li>
-      </ul>
-    </div>
-
-    <section class="axis-modeles">
-      <h3>1. Modèles IA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 03/12/2026 08h13 UTC+11, malgré une recherche sur OpenAI, Anthropic, Google DeepMind, Mistral AI, Meta AI et les classements publics (LMArena, Artificial Analysis).</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-outils">
-      <h3>2. Outils IA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 03/12/2026 08h13 UTC+11, malgré une recherche sur Copilot M365, GitHub Copilot et Gemini Workspace. Élément le plus proche mais hors fenêtre : changelog GitHub Copilot du 16/11/2026 annonçant la dépréciation de plusieurs modèles au 14/12/2026 et de MAI-Code-1.1-Flash au 18/12/2026.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-infra">
-      <h3>3. Infra / Réseau</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 03/12/2026 08h13 UTC+11, malgré une recherche sur Scale Computing, Synology, Dell, HP, Lenovo et Broadcom/VMware. Éléments déjà identifiés mais hors fenêtre : stockage actif-actif Synology PAS3600 (04/11/2026) et correctifs de sécurité critiques DSM/OAuth Synology-SA-26:20/21 (20/11/2026).</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:15%"></span></span>
-        <span class="conf-value">0,15 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-cyber">
-      <h3>4. Cybersécurité</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 03/12/2026 08h13 UTC+11, malgré une recherche sur Fortinet (FortiOS, FortiWeb, FortiManager, FortiAnalyzer), SASE, Zero Trust, EDR, le CERT-FR, l'ANSSI et le catalogue CISA KEV. Aucun avis daté avec certitude dans la fenêtre n'a pu être confirmé ; possible effet de latence d'indexation des pages d'actualité officielles plutôt qu'absence réelle d'événements.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-data">
-      <h3>5. DATA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune annonce officielle d'éditeur (Microsoft Fabric/Power BI, Databricks, Snowflake) trouvée datée avec certitude dans la fenêtre du 28/11 au 03/12/2026.</p>
-      <h4>Signaux faibles</h4>
-      <ul>
-        <li>Databricks : évolution annoncée de l'accès externe par défaut aux tables managées Unity Catalog pour les workspaces éligibles au profil de sécurité conformité, à effet du 10/12/2026 ; date de publication de l'annonce elle-même non confirmée dans la fenêtre. Communiqué relayé par un agrégateur de release notes, non vérifié indépendamment. <a href="https://releasebot.io/updates/categories/data-and-ml-platforms">Releasebot</a></li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:25%"></span></span>
-        <span class="conf-value">0,25 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-ia-ent">
-      <h3>6. IA métiers : logistique, commerce, négoce</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune nouveauté datée avec certitude dans la fenêtre du 28/11 au 03/12/2026, après recherche sur la presse spécialisée (LSA, Retail Dive, Supply Chain Dive, Supply Chain Magazine) et les éditeurs (SAP, Oracle, Microsoft Dynamics 365, Blue Yonder, Kinaxis, o9 Solutions, Manhattan Associates, Odoo, EBP, Sage).</p>
-      <h4>Signaux faibles</h4>
-      <ul>
-        <li><strong>Commerce et négoce / omnicanal</strong> — Intersport et Grain de Malice auraient réduit leur taux d'annulation de commandes e-commerce expédiées en magasin d'environ 20 % à moins de 10 % grâce à l'IA (déclaration citée par LSA ; date de publication non confirmée dans la fenêtre). Gain annoncé non vérifié indépendamment. <a href="https://www.lsa-conso.fr/ia-generative-comment-intersport-et-grain-de-malice-optimisent-leur-logistique-omnicanale-des-stocks,460923">LSA</a></li>
-        <li><strong>Logistique et supply chain / adoption</strong> — Databricks avance que 78 % des responsables supply chain déclarent utiliser l'IA sous une forme ou une autre, et un marché anticipé à 192,51 Md$ d'ici 2034 ; communiqué éditeur, non vérifié indépendamment, date non confirmée dans la fenêtre. <a href="https://www.databricks.com/fr/blog/ai-in-supply-chain">Databricks</a></li>
-        <li><strong>Logistique et supply chain / adoption</strong> — un rapport MHI cité par Techniques de l'Ingénieur indique que seulement 12 % des professionnels supply chain déclarent que leur organisation utilise déjà l'IA en opération ; étude indépendante, date du rapport non précisée. <a href="https://www.techniques-ingenieur.fr/actualite/articles/des-livraisons-mieux-gerees-grace-a-lia-81788/">Techniques de l'Ingénieur</a></li>
-      </ul>
-      <h4 class="alerte">Points d'alerte</h4>
-      <ul>
-        <li>Retail Dive signale un risque de perte de contrôle des données client et de désintermédiation des distributeurs lié à la dépendance aux agents IA d'achat externes (type Google UCP) ; signal de fond, non daté dans la fenêtre.</li>
-      </ul>
-      <p><em>Nouvelle-Calédonie</em> : aucune information spécifique à l'IA appliquée à la logistique d'importation, à la distribution locale ou à la logistique insulaire n'a été trouvée cette semaine ; absence confirmée, non comblée. Signal faible repéré sans date fiable : un marché « Coaching IA » (accompagnement individuel, secteur tourisme) de la Province Sud (réf. 2026 SMCC 9.37), à vérifier sur marchespublics.nc.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:25%"></span></span>
-        <span class="conf-value">0,25 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-souverain">
-      <h3>7. Infrastructure IA souveraine</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune nouveauté confirmée datée avec certitude dans la fenêtre du 28/11 au 03/12/2026 chez les clouds souverains (OVHcloud, Scaleway, 3DS Outscale, S3NS, Bleu) ni chez NVIDIA/AMD/Intel ou les fabricants de serveurs.</p>
-      <h4 class="alerte">Points d'alerte</h4>
-      <ul>
-        <li>NeurIPS 2026 se tient du 06 au 13/12/2026 (Sydney/Atlanta/Paris) : à surveiller pour les prochaines notes, hors fenêtre actuelle.</li>
-      </ul>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-agents">
-      <h3>8. Agents et protocoles</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune nouveauté confirmée et datée dans la fenêtre sur le Model Context Protocol (dernier changelog de spécification identifié : 28/07/2026) ni sur la sécurité des agents IA (derniers éléments identifiés : juillet-août 2026 et 21/11/2026, hors fenêtre), malgré une recherche ciblée.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-esn">
-      <h3>9. Marché des ESN et intégrateurs</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information nouvelle datée avec certitude dans la fenêtre du 28/11 au 03/12/2026 pour Capgemini, Sopra Steria, Eviden/Atos, Orange Business ou Numeum ; possible effet de latence d'indexation des newsrooms plutôt qu'absence réelle d'annonces.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-regl">
-      <h3>10. Réglementation et conformité IA</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune nouveauté réglementaire datée avec certitude et non déjà couverte dans la fenêtre du 28/11 au 03/12/2026. L'entrée en application le 02/12/2026 des interdictions supplémentaires de l'AI Act (systèmes de « nudification » et génération de matériel pédopornographique par IA) avait déjà été signalée comme échéance connue dans la note du 02/12/2026 ; non republiée ici faute d'élément nouveau.</p>
-      <p><em>Nouvelle-Calédonie</em> : aucune information spécifique au cadre réglementaire local de l'IA n'a été trouvée cette semaine ; absence confirmée, non comblée.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
-      </div>
-    </section>
-
-    <section class="axis-ao">
-      <h3>11. Appels d'offres et financements</h3>
-      <h4>Nouveautés</h4>
-      <p>Aucune information de moins de 5 jours trouvée à la date du 03/12/2026 08h13 UTC+11, ni au niveau français/européen (BOAMP, TED, Bpifrance, France 2030) ni en Nouvelle-Calédonie. Le dispositif « IA Booster France 2030 » (guichet Bpifrance, actif jusqu'au 31/12/2026) reste en cours mais n'est pas une nouveauté de la semaine.</p>
-      <p><em>Nouvelle-Calédonie</em> : aucun appel d'offres ou financement lié à l'IA n'a été trouvé cette semaine sur les sources locales (gouv.nc, province-sud.nc, province-nord.nc, cci.nc, opt.nc, marchespublics.nc) ; absence confirmée, non comblée.</p>
-      <div class="conf-row">
-        <span class="conf-label">Confiance section</span>
-        <span class="conf-bar"><span class="conf-fill" style="width:20%"></span></span>
-        <span class="conf-value">0,2 / 1,0</span>
       </div>
     </section>
 
