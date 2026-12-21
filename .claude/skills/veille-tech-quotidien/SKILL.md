@@ -29,7 +29,7 @@ La confidentialité n'est pas un critère de ce projet : la page est publique, c
 
 ## Filtre de maturité : l'IA à l'échelle de la Nouvelle-Calédonie
 
-Toute information des blocs 1 à 3 de la note, et toutes les sections du dossier hebdomadaire, sont lues à travers ce filtre. Chaque cas d'usage, outil ou pratique est étiqueté avec l'un des trois niveaux suivants (`<span class="niv niv-1">Niveau 1</span>`, etc.), traités à égalité (sauf pour le bloc 2, voir son critère calédonien) :
+Toute information des blocs 1 à 3 de la note, et toutes les sections du dossier hebdomadaire, sont lues à travers ce filtre. Chaque cas d'usage, outil ou pratique est étiqueté avec l'un des trois niveaux suivants (`<span class="niv niv-1">Niveau 1</span>`, etc.), traités à égalité :
 
 | Niveau | Nom | Définition | Exemples |
 |---|---|---|---|
@@ -55,20 +55,7 @@ Critères pour évaluer l'accessibilité en Nouvelle-Calédonie : disponibilité
 
 ### Détail du bloc 2 — Optimisation des processus métiers par l'IA
 
-Objectif : repérer les gains de productivité et les leviers de performance qu'une organisation calédonienne peut obtenir avec l'IA.
-
-**Critère calédonien (prioritaire sur la liste des processus)** : l'IA en entreprise est très peu développée en Nouvelle-Calédonie. Un cas d'usage n'est retenu que si les quatre conditions sont réunies :
-
-1. il est applicable à une PME, sans équipe data ni data scientist ;
-2. il relève du niveau 1 ou 2 (un cas de niveau 3 tient en une ligne au plus, en signal de tendance) ;
-3. il est éprouvé (en production ou retour client vérifié), pas seulement annoncé ;
-4. il peut démarrer avec les données courantes (tableurs, documents, e-mails, logiciel de gestion).
-
-Sont écartés : les cas de très grands groupes (entrepôts robotisés, jumeaux numériques, modèles dédiés), la recherche et les annonces générales sans application concrète. Retenir 5 cas au plus par note. Chaque cas indique le **premier pas** réalisable en moins d'un mois. S'il n'y a aucun cas conforme, l'écrire plutôt que d'élargir.
-
-**Aucune information client** (nom, secteur identifiable, extrait de dossier, opportunité commerciale) ne doit apparaître dans cette veille, qui est publique.
-
-Processus couverts :
+Objectif : repérer les gains de productivité et les leviers de performance qu'une organisation calédonienne peut obtenir avec l'IA. Processus couverts :
 
 - **Logistique et supply chain** : prévision de la demande, planification des approvisionnements, entrepôts (préparation de commandes, picking), tournées et transport, suivi de flotte, prévision des délais, transit et douane, litiges et retours.
 - **Commerce et négoce** : prévision des ventes, prévision des achats et réapprovisionnement, stocks et ruptures, tarification et marges, sourcing et évaluation des fournisseurs, analyse des devis, relances et recouvrement, saisie automatisée des commandes et des factures.
