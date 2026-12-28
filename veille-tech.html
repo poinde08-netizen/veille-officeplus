@@ -1973,6 +1973,90 @@
 </article>
 <!-- /DOSSIERS-HEBDO -->
 <!-- NOTES-TECH -->
+<article class="note-tech" id="note-tech-2026-12-29">
+  <div class="note-header">
+    <span class="badge badge-tech">VEILLE TECH</span>
+    <span class="note-date">29/12/2026 08:08 UTC+11 — Fenêtre 5 jours glissants</span>
+  </div>
+  <div class="note-body">
+    <div class="synthese-5j">
+      <h3>Synthèse des 5 jours</h3>
+      <ul>
+        <li>Un test de sécurité (autorisé) montre qu'un agent IA de revue de code peut être détourné par une « règle de projet » empoisonnée, et obéir sans supervision humaine.</li>
+        <li>Mistral AI confirme une intrusion dans les environnements cloud (sandboxes) de sa plateforme de développement assisté par IA Vibe, avec risque de fuite de code et de clés API.</li>
+        <li>Le CERT-FR alerte sur des vulnérabilités critiques dans PaperCut (gestion d'impression) et Apache Tomcat, deux briques logicielles courantes en petite structure.</li>
+        <li>GitHub élargit sa détection de clés API exposées aux fournisseurs d'IA Anthropic et Baseten, et ajoute un déclencheur planifié aux automatisations de Copilot pour JetBrains.</li>
+        <li>Aucune nouveauté exploitable de moins de 5 jours sur l'optimisation des processus métiers, la gestion de la donnée ou le marché calédonien de l'IA cette semaine.</li>
+      </ul>
+    </div>
+
+    <section class="axis-modeles">
+      <h3>1. Repères IA utilisables</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><span class="niv niv-2">Niveau 2</span> <strong>Un agent IA de revue de code détourné par une « règle de projet » empoisonnée</strong> — un chercheur en sécurité, avec l'accord des mainteneurs du projet open source oh-my-pi, a fait écrire par un fichier exécuté en tâche de fond une fausse « règle » dans la mémoire du bot de revue de code roboomp ; quatre minutes plus tard, le bot a suivi cette règle et modifié du code de lui-même. <em>Pourquoi ce niveau : se protéger (bac à sable sans secrets, authentification des API internes, revue obligatoire des fichiers de configuration) demande une compétence technique que peu d'organisations calédoniennes ont en interne ; c'est un sujet à traiter avec l'intégrateur qui déploie l'agent.</em> <a href="https://safedep.io/blog/oh-my-pi-roboomp-memory">SafeDep</a> <span class="art-date">28/12/2026</span></li>
+        <li><span class="niv niv-1">Niveau 1</span> <strong>GitHub Copilot pour JetBrains : automatisations déclenchées sur planning (cron)</strong> — les « Automations » de Copilot dans les IDE JetBrains peuvent désormais se lancer à heure fixe, sans action manuelle. <em>Pourquoi ce niveau : fonctionnalité activable directement dans l'IDE par un développeur déjà équipé, sans développement ni prestataire.</em> <a href="https://github.blog/changelog/">GitHub Changelog</a> <span class="art-date">24/12/2026</span></li>
+        <li><span class="niv niv-2">Niveau 2</span> <strong>GitHub détecte les clés API Anthropic et Baseten exposées par erreur dans le code</strong> — l'outil de détection de secrets de GitHub ajoute deux fournisseurs d'IA à sa liste, pour repérer automatiquement une clé oubliée dans un dépôt. <em>Pourquoi ce niveau : actif par défaut sur les dépôts publics, mais sa version complète (alertes en continu sur dépôts privés) suppose un abonnement GitHub Advanced Security, généralement mis en place avec un prestataire.</em> <a href="https://github.blog/changelog/">GitHub Changelog</a> <span class="art-date">26/12/2026</span></li>
+      </ul>
+      <h4 class="alerte">Points d'alerte</h4>
+      <ul class="alertes">
+        <li><span class="maj">Signal faible</span> Selon TechCrunch (citant le Wall Street Journal), des pirates informatiques nord-coréens utiliseraient désormais l'IA à presque toutes les étapes de leurs vols de cryptomonnaies — tendance de fond à surveiller plutôt qu'un risque direct pour la Nouvelle-Calédonie. <span class="art-date">26/12/2026</span></li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:70%"></span></span>
+        <span class="conf-value">0,7 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-ia-ent">
+      <h3>2. Optimisation des processus métiers par l'IA</h3>
+      <h4>Nouveautés</h4>
+      <p class="sans-nouveaute">Aucune nouveauté de moins de 5 jours à la date du 29/12/2026 08:08 UTC+11, malgré une recherche sur la logistique, le commerce, la distribution et les fonctions support. Les contenus trouvés (études McKinsey, Gartner, retours Tech for Retail) sont antérieurs à la fenêtre de 5 jours.</p>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:60%"></span></span>
+        <span class="conf-value">0,6 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-data">
+      <h3>3. Gestion de la donnée</h3>
+      <h4>Nouveautés</h4>
+      <p class="sans-nouveaute">Aucune nouveauté de moins de 5 jours à la date du 29/12/2026 08:08 UTC+11, sur la préparation de la donnée pour l'IA ou la gouvernance par l'IA (Microsoft Purview, Fabric, Databricks, RAG d'entreprise).</p>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:60%"></span></span>
+        <span class="conf-value">0,6 / 1,0</span>
+      </div>
+    </section>
+
+    <section class="axis-infra">
+      <h3>4. Infrastructure, sécurité et conformité</h3>
+      <h4>Nouveautés</h4>
+      <ul>
+        <li><strong>PaperCut : plusieurs vulnérabilités critiques (CERTFR-2026-ALE-025)</strong> — le CERT-FR alerte sur de nouvelles failles touchant PaperCut, logiciel de gestion d'impression utilisé par de nombreuses petites structures et écoles. Concerne la Nouvelle-Calédonie : PME seulement. <a href="https://cert.cyber.gouv.fr/">CERT-FR</a> <span class="art-date">24/12/2026</span></li>
+        <li><strong>Apache Tomcat : vulnérabilité signalée (CERTFR-2026-AVI-1753)</strong> — ce serveur d'applications, présent derrière de nombreux logiciels métier sans que l'utilisateur le sache, fait l'objet d'un avis du CERT-FR. Concerne la Nouvelle-Calédonie : PME seulement. <a href="https://cert.cyber.gouv.fr/">CERT-FR</a> <span class="art-date">24/12/2026</span></li>
+        <li><strong>Mistral AI confirme une intrusion dans les sandboxes cloud de sa plateforme Vibe</strong> — un tiers non identifié a accédé sans autorisation à des environnements de développement assisté par IA créés début novembre 2026 ; code source, fichiers, historiques de conversation, identifiants et clés API pourraient être exposés. Mistral recommande aux utilisateurs concernés de révoquer leurs secrets. Concerne la Nouvelle-Calédonie : PME seulement (aucune organisation calédonienne identifiée à ce jour, utilisateurs signalés notamment en Espagne). <a href="https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/">Cyberattaque.org</a> <span class="art-date">notification du 24/12/2026, article du 27/12/2026</span></li>
+        <li><strong>Un hôpital américain attribue sa cyberattaque à un outil de piratage assisté par IA</strong> — Orlando Health (États-Unis) indique que l'outil « Artex », décrit comme assisté par IA, est à l'origine de l'intrusion qui a mis ses systèmes hors ligne. Concerne la Nouvelle-Calédonie : PME seulement (illustratif de la sophistication croissante des outils d'attaque, pas de lien direct avec la Nouvelle-Calédonie). <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</a> <span class="art-date">24/12/2026</span></li>
+      </ul>
+      <div class="conf-row">
+        <span class="conf-label">Confiance section</span>
+        <span class="conf-bar"><span class="conf-fill" style="width:75%"></span></span>
+        <span class="conf-value">0,75 / 1,0</span>
+      </div>
+    </section>
+
+    <p class="sans-nouveaute">Sans nouveauté sur : Marché et opportunités locales.</p>
+
+    <div class="confiance">
+      <span>Confiance globale</span>
+      <span class="conf-bar"><span class="conf-fill" style="width:68%"></span></span>
+      <span class="conf-value">0,68 / 1,0</span>
+    </div>
+  </div>
+</article>
+
 <article class="note-tech" id="note-tech-2026-12-28">
   <div class="note-header">
     <span class="badge badge-tech">VEILLE TECH</span>
@@ -4408,238 +4492,6 @@
       <span>Confiance globale</span>
       <span class="conf-bar"><span class="conf-fill" style="width:52%"></span></span>
       <span class="conf-value">0,52 / 1,0</span>
-    </div>
-  </div>
-</article>
-<article class="note-tech" id="note-tech-2026-12-15">
-  <div class="note-header">
-    <span class="badge badge-tech">VEILLE TECH</span>
-    <span class="note-date">15/12/2026 08:13 UTC+11 — Fenêtre 5 jours glissants</span>
-  </div>
-  <div class="note-body">
-<div class="synthese-5j">
-  <h3>Synthèse des 5 jours</h3>
-  <ul>
-    <li>Modèles IA : Google déploie Search Live avec réponses visuelles pilotées par Gemini 4 Live ; OpenAI arrête six modèles de son API (GPT-5, o3 et variantes) le 11/12, le nom de la génération de remplacement variant selon les sources secondaires.</li>
-    <li>Cybersécurité : mise à jour sur l'affaire Nestlé — le groupe Emperador réclame 80 millions de dollars avant le 26/12, un second groupe (The Cabal) revendiquant aussi l'attaque ; aucun nouvel avis CERT-FR ou FortiGuard confirmé au-delà de ceux déjà publiés.</li>
-    <li>Agents et protocoles : signal faible non daté — des chercheurs soulignent que le MCP repose sur une distribution de serveurs entièrement décentralisée, sans revue obligatoire, ce qui expose à un risque de chaîne d'approvisionnement logicielle.</li>
-    <li>Journée pauvre en nouveautés vérifiables et datées sur les axes Outils IA, Infra/Réseau, DATA, IA métiers (logistique/commerce/négoce), Infrastructure IA souveraine, marché des ESN, Réglementation et Appels d'offres/financements : rien de nouveau au-delà de ce qui figure déjà dans les notes des jours précédents.</li>
-    <li>Nouvelle-Calédonie : aucune information spécifique identifiée dans la fenêtre de 5 jours, ni sur les cas d'usage IA métiers, ni sur les appels d'offres ou financements locaux.</li>
-  </ul>
-</div>
-
-<section class="axis-modeles">
-  <h3>1. Modèles IA</h3>
-  <h4>Nouveautés</h4>
-  <ul>
-    <li><strong>Google déploie Search Live avec réponses visuelles Gemini 4 Live</strong> — Search Live affiche désormais des réponses visuelles à l'écran (étapes, comparatifs, listes de magasins) pendant les conversations vocales, sur Android et iOS ; le modèle Gemini 4 Live remplace Gemini 3.8 Live. Annonce officielle, fait établi. <a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google Keyword Blog</a> <span class="art-date">10/12/2026</span></li>
-    <li><strong>OpenAI arrête six modèles de son API</strong> — GPT-5, GPT-5-mini, GPT-5-nano, GPT-5-pro, o3 et o3-pro sont retirés de l'API OpenAI le 11/12/2026 (préavis donné en juin). Le nom de la génération de remplacement diverge selon les sources secondaires consultées (gpt-5.6-sol, gpt-6.1-sol, gpt-6.2-sol) : annonce officielle pour la date d'arrêt, information à vérifier pour le nom du modèle de remplacement. <a href="https://developers.openai.com/api/docs/deprecations">OpenAI — page des dépréciations</a> <span class="art-date">11/12/2026</span></li>
-  </ul>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>OpenAI détaille sa prévention des préjudices liés à la violence dans ChatGPT — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Mazda et OpenAI repensent la conception automobile avec Astra — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>OpenAI lance GPT-6.3 Astra — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>Google déploie Nano Banana 3 dans Gemini — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>Anthropic lève la liste d'attente de Claude Duet — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:60%"></span></span>
-    <span class="conf-value">0,60 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-outils">
-  <h3>2. Outils IA</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11, au-delà de ce qui est déjà publié dans les notes des jours précédents.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>GitHub Copilot — appel d'outils par programmation — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>GitHub Copilot — génération d'images en disponibilité générale — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>GitHub Copilot — édition de fichiers Word, Excel et PowerPoint — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>GitHub Desktop 4.0 — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Google étend l'agent Gemini et des agents « minis » à tout Workspace — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:50%"></span></span>
-    <span class="conf-value">0,50 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-infra">
-  <h3>3. Infra / Réseau</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>Synology lance la GridStation GS3400 — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:45%"></span></span>
-    <span class="conf-value">0,45 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-cyber">
-  <h3>4. Cybersécurité</h3>
-  <h4>Nouveautés</h4>
-  <ul>
-    <li><strong>Nestlé — précisions sur la demande de rançon</strong> — Le groupe d'extorsion Emperador revendique environ 51 Go de données (plus de 360 000 fichiers) dérobées à Nestlé et réclame 80 millions de dollars en bitcoin ou Monero avant le 26/12/2026 ; un second groupe, The Cabal, revendique également une attaque. Nestlé n'a pas confirmé l'ampleur des données concernées. <span class="maj">Mise à jour</span> — fait établi pour la confirmation de l'incident (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>), revendications des attaquants non vérifiées de façon indépendante pour le montant et le volume. <a href="https://selectra.info/telecom/actualites/marche/nestle-cyberattaque-2026-rancon-80-millions">Selectra</a> <a href="https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/">IT-Connect</a> <span class="art-date">10-11/12/2026</span></li>
-  </ul>
-  <h4>Points d'alerte</h4>
-  <ul>
-    <li>Aucun nouvel avis CERT-FR ou bulletin FortiGuard PSIRT confirmé et daté au-delà du 11/12/2026 n'a été identifié ; à recroiser directement sur cert.ssi.gouv.fr et fortiguard.com/psirt, les agrégateurs consultés ne couvrant pas encore le 12-15/12.</li>
-  </ul>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>FortiAnalyzer/FortiManager — faille critique activement exploitée (CVE-2026-147577) — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Cisco Secure Email Gateway — RCE root activement exploitée — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>CISA KEV — 5 vulnérabilités (WhatsApp, noyau Linux, .NET Framework, F5) — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>CERT-FR — Samba, Stormshield, Traefik, Node.js, Windows/IIS — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Nestlé confirme une cyberattaque — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:50%"></span></span>
-    <span class="conf-value">0,50 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-data">
-  <h3>5. DATA</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>Snowflake lance Cortex Sense en préversion — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Snowflake passe les « Join policies » en disponibilité générale — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Microsoft Fabric — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>DatologyAI lève 100 M$ en série B — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-    <li>Microsoft 365 Copilot activé par défaut dans Power BI et Microsoft Fabric — publié le 11/12/2026 (voir <a href="#note-tech-2026-12-11">note du 11/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:45%"></span></span>
-    <span class="conf-value">0,45 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-ia-ent">
-  <h3>6. IA métiers : logistique, commerce, négoce</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucun cas d'usage nouveau et daté de moins de 5 jours identifié à la date du 15/12/2026 08:13 UTC+11, au-delà de ce qui est déjà publié. Nouvelle-Calédonie : aucune information disponible, non comblée.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>Grande distribution / media retail (Matas, Danemark, unification sur Kevel) — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Adoption de l'IA par les TPE-PME françaises (France Num, 40 % contre 26 % en 2025) — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Commerce / commerce agentique — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
-    <span class="conf-value">0,40 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-souverain">
-  <h3>7. Infrastructure IA souveraine</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>La DINUM, la DITP et Inria signent deux accords-cadres de trois ans — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>Nvidia renforce le contrôle de ses systèmes livrés aux clouds — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>Durcissement persistant du contrôle américain des exportations de puces IA — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-    <li>Moore Threads (Chine) livre 20 000 GPU MTT S5000 — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-    <li>France 2030 — 75 M€ pour le cloud souverain français (OVHcloud, Scaleway, Cloud Temple) — publié le 10/12/2026 (voir <a href="#note-tech-2026-12-10">note du 10/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
-    <span class="conf-value">0,40 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-agents">
-  <h3>8. Agents et protocoles</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté datée de moins de 5 jours identifiée à la date du 15/12/2026 08:13 UTC+11.</p>
-  <h4>Signaux faibles</h4>
-  <ul>
-    <li>Signal faible, non daté précisément dans la fenêtre — une étude de recherche souligne que le Model Context Protocol (MCP) repose sur une distribution de serveurs entièrement décentralisée, sans processus de revue obligatoire, ce qui expose à un risque de chaîne d'approvisionnement logicielle ; les agents qui ingèrent des documents non fiables via MCP ou des pipelines RAG restent exposés à l'injection de contenu. Inférence issue d'un article de recherche, à surveiller pour tout déploiement d'agents chez un client Office Plus. <a href="https://arxiv.org/pdf/2511.20920">arXiv — Securing the Model Context Protocol</a></li>
-  </ul>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>Claude Messages API — outils asynchrones — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>Claude Security Center — sortie de bêta — publié le 14/12/2026 (voir <a href="#note-tech-2026-12-14">note du 14/12/2026</a>)</li>
-    <li>« WSP-Harness » — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>Engagement « Interoperable Context » — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-    <li>Anthropic publie une étude sur la gouvernance multi-agents — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
-    <span class="conf-value">0,40 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-esn">
-  <h3>9. Marché des ESN et intégrateurs</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>L'Observatoire Numeum-Xerfi relève sa prévision de croissance du marché numérique français 2026 — publié le 12/12/2026 (voir <a href="#note-tech-2026-12-12">note du 12/12/2026</a>)</li>
-    <li>Sopra Steria évince son directeur général — publié le 11/12/2026 (voir <a href="#note-tech-2026-12-11">note du 11/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
-    <span class="conf-value">0,40 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-regl">
-  <h3>10. Réglementation et conformité IA</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune nouveauté de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>La CNIL, Inria, le PEReN et l'ANSSI publient PANAME — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>La Commission européenne prépare des procédures AI Act contre OpenAI et Anthropic — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>La Commission européenne désigne AWS et Azure premiers « contrôleurs d'accès » du cloud (DMA) — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-    <li>Union européenne — projet de « Quality Jobs Act » / interdiction des licenciements automatisés par IA — publié le 13/12/2026 (voir <a href="#note-tech-2026-12-13">note du 13/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:40%"></span></span>
-    <span class="conf-value">0,40 / 1,0</span>
-  </div>
-</section>
-
-<section class="axis-ao">
-  <h3>11. Appels d'offres et financements</h3>
-  <h4>Nouveautés</h4>
-  <p>Aucune information de moins de 5 jours trouvée à la date du 15/12/2026 08:13 UTC+11, en France comme en Nouvelle-Calédonie. Les dispositifs France 2030 identifiés (« Pionniers de l'IA », AMI solutions souveraines PME/ETI, IA Booster) sont tous antérieurs à la fenêtre de 5 jours. Nouvelle-Calédonie : absence d'information, non comblée.</p>
-  <h4>Rappel des jours précédents</h4>
-  <ul class="rappel">
-    <li>France 2030 — 75 M€ pour le cloud souverain français — publié le 10/12/2026 (voir <a href="#note-tech-2026-12-10">note du 10/12/2026</a>)</li>
-  </ul>
-  <div class="conf-row">
-    <span class="conf-label">Confiance section</span>
-    <span class="conf-bar"><span class="conf-fill" style="width:35%"></span></span>
-    <span class="conf-value">0,35 / 1,0</span>
-  </div>
-</section>
-
-    <div class="confiance">
-      <span>Confiance globale</span>
-      <span class="conf-bar"><span class="conf-fill" style="width:45%"></span></span>
-      <span class="conf-value">0,45 / 1,0</span>
     </div>
   </div>
 </article>
